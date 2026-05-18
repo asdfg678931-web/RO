@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nextep Dynamics | Next Step in Robotics</title>
+    <meta name="description" content="동양미래대학교 로봇소프트웨어과의 혁신적인 기술력을 바탕으로 설립된 첨단 로보틱스 기업 Nextep Dynamics입니다.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 접근성을 위한 본문 건너뛰기 링크 -->
+    <a href="#main-content" class="skip-link">본문 바로가기</a>
+
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation" aria-label="메인 네비게이션">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="홈으로 이동">NEXTEP<span>DYNAMICS</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-item">회사소개</a></li>
+                <li><a href="#products" class="nav-item">제품소개</a></li>
+                <li><a href="#school" class="nav-item">학교소개</a></li>
+                <li><a href="#department" class="nav-item">학과소개</a></li>
+                <li><a href="#board" class="nav-item">고객게시판</a></li>
+            </ul>
+            <button class="hamburger" aria-label="메뉴 열기" aria-expanded="false" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero Section (Company Intro) -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="badge fade-in-up">Born from Dongyang Mirae Univ.</span>
+                <h1 class="fade-in-up delay-1">Next Step in<br><span class="gradient-text">Robotics</span></h1>
+                <p class="fade-in-up delay-2">동양미래대학교 로봇소프트웨어과의 독보적인 연구 성과가 세상을 바꿉니다.<br>소프트웨어와 하드웨어의 완벽한 융합으로 미래 산업의 새로운 기준을 제시하는 Nextep Dynamics.</p>
+                <div class="hero-actions fade-in-up delay-3">
+                    <a href="#products" class="btn btn-primary" tabindex="0">제품 라인업 보기</a>
+                    <a href="#department" class="btn btn-secondary" tabindex="0">핵심 기술력 확인</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="portfolio" aria-labelledby="products-title">
+            <div class="section-title">
+                <h2 id="products-title">Products & Solutions</h2>
+                <p>혁신적인 자체 개발 로보틱스 라인업</p>
+            </div>
+            
+            <div class="portfolio-container">
+                <!-- Product 1: Bipedal -->
+                <div class="portfolio-feature slide-in-left">
+                    <div class="feature-img" tabindex="0">
+                        <img src="hero.png" alt="험지를 돌파하는 고기동 재난구조용 이족보행 로봇 전신 모습" />
+                    </div>
+                    <div class="feature-text">
+                        <h3>1. 고기동 재난구조용 이족보행 로봇 <span class="flagship-badge">플래그십</span></h3>
+                        <p class="highlight-text">험지 돌파 및 인명 구조에 특화된 휴머노이드 시스템</p>
+                        <p>비정형 환경에서도 안정적으로 자세를 유지하는 실시간 밸런싱 제어 알고리즘과 라이다(LiDAR) 기반 3D 지형 매핑 기술이 집약된 플래그십 모델입니다. 고출력 모터와 자체 설계된 관절 구조를 통해 극한의 재난 현장에서 인명 구조 임무를 수행합니다.</p>
+                        <div class="tech-stack">
+                            <span class="tag">실시간 밸런싱 제어</span>
+                            <span class="tag">LiDAR 3D 매핑</span>
+                            <span class="tag">C/C++</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: F&B Serving -->
+                <div class="portfolio-feature reverse slide-in-right">
+                    <div class="feature-img" tabindex="0">
+                        <img src="serving.png" alt="고급 레스토랑에서 부드럽게 주행 중인 지능형 F&B 서빙 로봇" />
+                    </div>
+                    <div class="feature-text">
+                        <h3>2. 지능형 F&B 맞춤형 서빙 및 관제 로봇</h3>
+                        <p class="highlight-text">자율주행과 AI 비전 기반의 스마트 매장 관제</p>
+                        <p>단순한 경로 이동을 넘어 매장 내 돌발 상황을 유연하게 회피하고, 고객 테이블 상태를 실시간으로 파악합니다. 하드웨어의 자율주행(SLAM)뿐만 아니라, Firebase 실시간 데이터베이스와 연동된 웹 대시보드를 통해 관리자가 매장 전체를 직접 관제할 수 있는 소프트웨어적 역량이 돋보입니다.</p>
+                        <div class="tech-stack">
+                            <span class="tag">자율주행(SLAM)</span>
+                            <span class="tag">비전 AI</span>
+                            <span class="tag">Firebase 관제 대시보드</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: Smart Factory -->
+                <div class="portfolio-feature slide-in-left">
+                    <div class="feature-img" tabindex="0">
+                        <img src="factory.png" alt="레이저 스캐닝과 카메라로 조립 라인을 검사하는 스마트팩토리 AI 비전 시스템" />
+                    </div>
+                    <div class="feature-text">
+                        <h3>3. 스마트팩토리 통합 AI 비전 솔루션</h3>
+                        <p class="highlight-text">초저지연 통신 기반의 실시간 딥러닝 불량 검출</p>
+                        <p>공장 조립 라인을 지나가는 부품의 미세한 불량을 즉각적으로 찾아내고 하드웨어를 제어하는 통합 솔루션입니다. Python/C# 기반으로 구축된 AI 딥러닝 뇌(Brain)와 PLC 등 공장 제어 기기 간의 초저지연 통신을 통해 수율을 극대화합니다.</p>
+                        <div class="tech-stack">
+                            <span class="tag">딥러닝 이미지 분류</span>
+                            <span class="tag">PLC 통신</span>
+                            <span class="tag">Python / C#</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4: Desktop Companion -->
+                <div class="portfolio-feature reverse slide-in-right">
+                    <div class="feature-img" tabindex="0">
+                        <img src="desktop.png" alt="책상 위에 놓인 귀엽고 세련된 디자인의 소형 데스크탑 반려 로봇" />
+                    </div>
+                    <div class="feature-text">
+                        <h3>4. 커스텀 가능 데스크탑 AI 반려 로봇</h3>
+                        <p class="highlight-text">나만의 비서이자 친구, B2C 타겟형 소형 로봇</p>
+                        <p>책상 위에 두고 업무 일정을 관리하거나 감정을 표현하며 상호작용하는 스마트 로봇입니다. 사용자가 직접 코드를 수정하여 로봇의 성격이나 LED 동작을 커스텀할 수 있는 개방성을 지니고 있어, 일반 소비자들의 코딩 교육 및 일상 보조 역할로 탁월한 기획력을 보여줍니다.</p>
+                        <div class="tech-stack">
+                            <span class="tag">음성 인식/합성</span>
+                            <span class="tag">아두이노(Arduino)</span>
+                            <span class="tag">오픈소스 커스텀</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- School Section -->
+        <section id="school" class="school" aria-labelledby="school-title">
+            <div class="section-title">
+                <h2 id="school-title">동양미래대학교</h2>
+                <p>Global Leaders in Tech & Innovation</p>
+            </div>
+            <div class="school-container glass-panel fade-in">
+                <div class="school-text">
+                    <h3>미래 산업을 이끄는 실무 중심 인재 양성의 요람</h3>
+                    <p>Nextep Dynamics의 든든한 기술적 기반이 된 <strong>동양미래대학교</strong>는 4차 산업혁명 시대에 발맞춰 아낌없는 첨단 연구 인프라와 실무 중심의 교육을 제공합니다. 우리는 학교의 철학을 이어받아 세계를 무대로 하는 기술 혁신을 선도하고 있습니다.</p>
+                    <ul class="check-list">
+                        <li><span>✓</span> 최첨단 실습실 및 아낌없는 연구 장비 지원</li>
+                        <li><span>✓</span> 현장 중심, 문제 해결 능력 위주의 실무 교육과정</li>
+                        <li><span>✓</span> 탄탄한 산학협력을 바탕으로 한 학생 스타트업 창업 지원</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Department Section -->
+        <section id="department" class="department" aria-labelledby="dept-title">
+            <div class="department-overlay"></div>
+            <div class="department-content fade-in">
+                <h2 id="dept-title">혁신의 DNA, <span>로봇소프트웨어과</span></h2>
+                <p>로봇의 두뇌를 설계하고 제어하는 핵심 소프트웨어 기술의 집약체.<br>Nextep Dynamics의 모든 제품 라인업은 <strong>동양미래대학교 로봇소프트웨어과</strong>의 <br>전문적이고 체계적인 커리큘럼(AI, 컴퓨터 비전, 제어 알고리즘)에서 탄생했습니다.</p>
+                <div class="stats">
+                    <div class="stat-item" tabindex="0">
+                        <h3>AI & Vision</h3>
+                        <p>인공지능 및 영상처리</p>
+                    </div>
+                    <div class="stat-item" tabindex="0">
+                        <h3>Control</h3>
+                        <p>동역학 및 로봇 제어</p>
+                    </div>
+                    <div class="stat-item" tabindex="0">
+                        <h3>Software</h3>
+                        <p>임베디드 및 시스템 SW</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Board / Community Section -->
+        <section id="board" class="community" aria-labelledby="board-title">
+            <div class="section-title">
+                <h2 id="board-title">고객 및 기술 지원 게시판</h2>
+                <p>제품 관련 문의나 기술 피드백을 자유롭게 남겨주세요.</p>
+            </div>
+            <div class="community-container">
+                <!-- Write Form -->
+                <div class="board-form glass-panel">
+                    <h3>문의 남기기</h3>
+                    <form id="post-form">
+                        <div class="form-group">
+                            <label for="post-author" class="sr-only">작성자 이름</label>
+                            <input type="text" id="post-author" placeholder="작성자 이름 (기업명)" required tabindex="0">
+                        </div>
+                        <div class="form-group">
+                            <label for="post-password" class="sr-only">비밀번호</label>
+                            <input type="password" id="post-password" placeholder="비밀번호 (글 수정/삭제시 필요)" required tabindex="0">
+                        </div>
+                        <div class="form-group">
+                            <label for="post-content" class="sr-only">내용</label>
+                            <textarea id="post-content" rows="4" placeholder="제품 도입 문의사항이나 로봇소프트웨어과 협력 문의를 남겨주세요!" required tabindex="0"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-secondary interactive-btn" tabindex="0">등록하기</button>
+                    </form>
+                </div>
+
+                <!-- Post List -->
+                <div class="board-list glass-panel">
+                    <h3>게시글 목록</h3>
+                    <div id="posts-container" aria-live="polite">
+                        <!-- Posts will be generated here by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Delete Modal -->
+    <div id="delete-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-content glass-panel">
+            <button class="close-btn" aria-label="모달 닫기" tabindex="0">&times;</button>
+            <h3 id="modal-title">글 삭제</h3>
+            <p>이 글을 삭제하려면 작성 시 입력한 비밀번호를 입력하세요.</p>
+            <label for="delete-password" class="sr-only">비밀번호 확인</label>
+            <input type="password" id="delete-password" placeholder="비밀번호" tabindex="0">
+            <input type="hidden" id="delete-post-id">
+            <div class="modal-actions">
+                <button id="confirm-delete" class="btn btn-danger interactive-btn" tabindex="0">삭제</button>
+                <button id="cancel-delete" class="btn interactive-btn" tabindex="0">취소</button>
+            </div>
+            <p id="delete-error" class="error-msg" role="alert"></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-logo">NEXTEP<span>DYNAMICS</span></div>
+            <p>Powered by Dongyang Mirae Univ. Robot Software Dept.</p>
+            <p class="copyright">© 2026 Nextep Dynamics. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Firebase Compat 라이브러리 (로컬 환경 지원용) -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+    
+    <script src="app.js"></script>
+</body>
+</html>
